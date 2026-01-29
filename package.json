@@ -1,0 +1,21 @@
+{
+  "name": "nimap-machine-test",
+  "version": "1.0.0",
+  "description": "Node.js + Angular + RDBMS - Category & Product Master with CRUD",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "db:init": "node server/scripts/initDb.js",
+    "client": "cd client && npm start",
+    "client:build": "cd client && npm run build",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "keywords": ["nodejs", "angular", "express", "sqlite", "crud"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^11.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.1"
+  }
+}
